@@ -1,9 +1,9 @@
 {
   "repository": "relaton/relaton-data-jcgm",
   "workflow": "Crawler",
-  "run_id": "51656123568",
+  "run_id": "51791813637",
   "run_attempt": "1",
-  "source_revision": "88b7b701e9d76669c007678d67d91503282e4563",
-  "crawler": "bundle exec ruby crawler.rb",
-  "crawled_at": "2026-12-24T19:51:27Z"
+  "source_revision": "8fcc58a738377b2aee5d3ad5ec8310c21b678822",
+  "crawler": "bundle exec relaton-fetch jcgm",
+  "crawled_at": "2026-12-25T13:24:37Z"
 }
