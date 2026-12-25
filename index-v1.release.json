@@ -1,11 +1,11 @@
 {
   "version": 1,
   "index": "index-v1",
-  "sha256": "a98782db240da08a821c43cdb20a171672e77f0de2189c32490a9982b86b4427",
-  "bytes": 560,
+  "sha256": "ec77d17312827f6bfc9d5d64f4af1a8d9ac6aa0aba03b1c73710ad39f939d79c",
+  "bytes": 508,
   "count": 27,
-  "generated": "2026-10-28T19:23:00Z",
-  "source_revision": "29c611db047a7a271dc634e72eeedb06517913b1",
-  "run_id": "40753695939",
+  "generated": "2026-12-25T19:38:30Z",
+  "source_revision": "8a8b019005c1d7e6aacfc00d968e031faccda2d0",
+  "run_id": "51837591536",
   "repository": "relaton/relaton-data-jcgm"
 }
